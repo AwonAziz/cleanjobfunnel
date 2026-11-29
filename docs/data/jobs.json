@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:38:27.746037+00:00",
+  "generated_at": "2026-11-29T02:38:14.739531+00:00",
   "count": 42,
   "jobs": [
     {
@@ -923,7 +923,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 19d ago"
+        "posted 20d ago"
       ],
       "score": 45,
       "is_senior": false,
