@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:27:17.836121+00:00",
+  "generated_at": "2026-11-30T10:34:29.949489+00:00",
   "count": 42,
   "jobs": [
     {
@@ -259,7 +259,7 @@
         "via alias \"AI Tooling\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 29d ago"
+        "posted 30d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -720,7 +720,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 5d ago",
+        "posted 6d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -857,7 +857,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -879,7 +879,7 @@
       "match_reasons": [
         "title matches \"ML Engineer\"",
         "remote-friendly location",
-        "posted 28d ago",
+        "posted 29d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -948,7 +948,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 20d ago"
+        "posted 21d ago"
       ],
       "score": 45,
       "is_senior": false,
