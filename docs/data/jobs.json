@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:51:28.218371+00:00",
+  "generated_at": "2026-12-05T17:48:58.038087+00:00",
   "count": 41,
   "jobs": [
     {
@@ -55,6 +55,30 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
+    },
+    {
+      "id": "82db12c33fa2f287",
+      "title": "Site Reliability Engineer (DevOps)",
+      "company": "Jibble Group",
+      "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-05T15:20:04+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Site Reliability Engineer\"",
+        "title matches \"SRE\"",
+        "via alias \"Site Reliability Engineer\"",
+        "remote-friendly location",
+        "posted 0d ago"
+      ],
+      "score": 70,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-05T17:48:58.038087+00:00"
     },
     {
       "id": "a1e7d7c3c01eeba3",
@@ -199,7 +223,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 8d ago"
+        "posted 9d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -226,7 +250,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 15d ago"
+        "posted 16d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -254,7 +278,7 @@
         "via alias \"AI Tooling\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 24d ago"
+        "posted 25d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -714,7 +738,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -740,7 +764,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -766,7 +790,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -788,7 +812,7 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "direct from company board",
-        "posted 24d ago",
+        "posted 25d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -811,35 +835,12 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "direct from company board",
-        "posted 28d ago"
+        "posted 29d ago"
       ],
       "score": 50,
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-11-06T16:14:43.446900+00:00"
-    },
-    {
-      "id": "a3f99159d87e1d52",
-      "title": "Senior Applied AI Engineer, Document Intelligence",
-      "company": "Vertican",
-      "url": "https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-11-05T17:12:27+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"AI Engineer\"",
-        "remote-friendly location",
-        "posted 29d ago",
-        "senior-leaning"
-      ],
-      "score": 45,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-05T08:51:28.218371+00:00"
     },
     {
       "id": "33e365e284afe03d",
