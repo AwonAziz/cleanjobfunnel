@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T15:40:27.549853+00:00",
-  "count": 51,
+  "generated_at": "2026-12-09T01:27:51.631732+00:00",
+  "count": 53,
   "jobs": [
     {
       "id": "19d11853d84f8a59",
@@ -55,6 +55,31 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
+    },
+    {
+      "id": "140fabf86a477a6e",
+      "title": "Staff Site Reliability Engineer",
+      "company": "Okta",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-08T18:34:33+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Site Reliability Engineer\"",
+        "title matches \"SRE\"",
+        "via alias \"Site Reliability Engineer\"",
+        "remote-friendly location",
+        "posted 0d ago",
+        "senior-leaning"
+      ],
+      "score": 70,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-09T01:27:51.631732+00:00"
     },
     {
       "id": "3cc4c6f2c681a83d",
@@ -147,7 +172,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 3d ago",
+        "posted 4d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -197,7 +222,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 8d ago",
+        "posted 9d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -222,7 +247,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 14d ago"
+        "posted 15d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -246,7 +271,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 18d ago",
+        "posted 19d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -328,7 +353,7 @@
         "via alias \"AI Tooling\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 27d ago"
+        "posted 28d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -520,6 +545,28 @@
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
     },
     {
+      "id": "40e92ee499a54e48",
+      "title": "Cloud DevOps Engineer",
+      "company": "AppGate Cybersecurity, Inc.",
+      "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-08T23:00:22+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"DevOps Engineer\"",
+        "remote-friendly location",
+        "posted 0d ago"
+      ],
+      "score": 50,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-09T01:27:51.631732+00:00"
+    },
+    {
       "id": "aec91a0220ca6e91",
       "title": "DevOps Engineer - AWS",
       "company": "Intermedia",
@@ -579,7 +626,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 0d ago",
+        "posted 1d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -625,7 +672,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 1d ago",
+        "posted 2d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -716,7 +763,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 2d ago",
+        "posted 3d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -739,7 +786,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 3d ago"
+        "posted 4d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -850,7 +897,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 5d ago",
+        "posted 6d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -872,30 +919,6 @@
       "tags": [],
       "match_reasons": [
         "title matches \"Platform Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago",
-        "senior-leaning"
-      ],
-      "score": 50,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-05T08:51:28.218371+00:00"
-    },
-    {
-      "id": "f69a9968c3fd58af",
-      "title": "Principal Infrastructure Engineer",
-      "company": "Sezzle",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-principal-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-11-30T18:32:46+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
         "posted 7d ago",
         "senior-leaning"
@@ -1031,6 +1054,30 @@
       "first_seen": "2026-11-10T20:30:02.821582+00:00"
     },
     {
+      "id": "f69a9968c3fd58af",
+      "title": "Principal Infrastructure Engineer",
+      "company": "Sezzle",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-principal-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-11-30T18:32:46+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "via alias \"Infrastructure Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-05T08:51:28.218371+00:00"
+    },
+    {
       "id": "a838ff5d6e5439bd",
       "title": "Senior Platform Engineer",
       "company": "Coder Technologies Inc.",
@@ -1045,7 +1092,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 10d ago",
+        "posted 11d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1090,7 +1137,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 21d ago",
+        "posted 22d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1113,7 +1160,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 21d ago",
+        "posted 22d ago",
         "senior-leaning"
       ],
       "score": 45,
