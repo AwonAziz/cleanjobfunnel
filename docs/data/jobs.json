@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T10:22:56.635391+00:00",
-  "count": 52,
+  "generated_at": "2026-12-12T03:42:42.541025+00:00",
+  "count": 54,
   "jobs": [
     {
       "id": "19d11853d84f8a59",
@@ -73,7 +73,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 0d ago",
+        "posted 1d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -98,7 +98,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 2d ago",
+        "posted 3d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -173,7 +173,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 5d ago"
+        "posted 6d ago"
       ],
       "score": 70,
       "is_senior": false,
@@ -197,7 +197,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 6d ago",
+        "posted 7d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -229,6 +229,33 @@
       "is_senior": true,
       "also_on": [],
       "first_seen": "2026-12-05T08:51:28.218371+00:00"
+    },
+    {
+      "id": "552df740a9a73847",
+      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
+      "company": "Volga Partners",
+      "url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-11-18T11:31:31+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"ML Engineer\"",
+        "title matches \"AI Engineer\"",
+        "via alias \"AI/ML Engineer\"",
+        "title matches \"AI/ML Engineer\"",
+        "title matches \"LLM Engineer\"",
+        "via alias \"LLM Systems\"",
+        "remote-friendly location",
+        "posted 23d ago"
+      ],
+      "score": 65,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-12T03:42:42.541025+00:00"
     },
     {
       "id": "e9b1660aa39221b0",
@@ -273,7 +300,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -298,7 +325,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -322,7 +349,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 21d ago",
+        "posted 22d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -349,7 +376,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 14d ago"
+        "posted 15d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -376,7 +403,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 21d ago"
+        "posted 22d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -403,10 +430,9 @@
         "title matches \"AI Platform\"",
         "via alias \"AI Tooling\"",
         "remote-friendly location",
-        "direct from company board",
-        "posted 30d ago"
+        "direct from company board"
       ],
-      "score": 60,
+      "score": 55,
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-11-10T20:30:02.821582+00:00"
@@ -634,7 +660,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 2d ago"
+        "posted 3d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -701,7 +727,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 3d ago",
+        "posted 4d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -792,7 +818,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 6d ago"
+        "posted 7d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -862,7 +888,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 15d ago"
+        "posted 16d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -888,7 +914,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 15d ago"
+        "posted 16d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -914,7 +940,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 15d ago"
+        "posted 16d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -922,27 +948,25 @@
       "first_seen": "2026-11-25T12:27:18.414197+00:00"
     },
     {
-      "id": "075709a517b15ab2",
-      "title": "Senior Applied AI Engineer",
+      "id": "729b8e41a10d894c",
+      "title": "DevOps Engineer, GPS",
       "company": "Scale AI",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4613839005",
       "source": "greenhouse",
       "tier": 1,
-      "location": "Kuwait City, Kuwait",
+      "location": "Doha, Qatar",
       "group": "ai-native",
-      "posted_at": "2026-11-10T14:48:49+00:00",
+      "posted_at": "2025-09-30T03:55:23+00:00",
       "salary": null,
       "tags": [],
       "match_reasons": [
-        "title matches \"AI Engineer\"",
-        "direct from company board",
-        "posted 30d ago",
-        "senior-leaning"
+        "title matches \"DevOps Engineer\"",
+        "direct from company board"
       ],
-      "score": 50,
-      "is_senior": true,
+      "score": 45,
+      "is_senior": false,
       "also_on": [],
-      "first_seen": "2026-11-10T20:30:02.821582+00:00"
+      "first_seen": "2026-12-12T03:42:42.541025+00:00"
     },
     {
       "id": "d838abe249993e0f",
@@ -1004,7 +1028,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 8d ago",
+        "posted 9d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1051,7 +1075,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 10d ago",
+        "posted 11d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1074,7 +1098,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 13d ago",
+        "posted 14d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1119,7 +1143,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 24d ago",
+        "posted 25d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1142,7 +1166,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 24d ago",
+        "posted 25d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1173,6 +1197,28 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-02T12:57:48.526785+00:00"
+    },
+    {
+      "id": "075709a517b15ab2",
+      "title": "Senior Applied AI Engineer",
+      "company": "Scale AI",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005",
+      "source": "greenhouse",
+      "tier": 1,
+      "location": "Kuwait City, Kuwait",
+      "group": "ai-native",
+      "posted_at": "2026-11-10T14:48:49+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"AI Engineer\"",
+        "direct from company board",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-11-10T20:30:02.821582+00:00"
     },
     {
       "id": "e32a28f812b949cf",
