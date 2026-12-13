@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:10:31.672714+00:00",
+  "generated_at": "2026-12-13T23:54:34.901718+00:00",
   "count": 55,
   "jobs": [
     {
@@ -73,7 +73,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 2d ago",
+        "posted 3d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -98,7 +98,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 4d ago",
+        "posted 5d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -157,30 +157,6 @@
       "first_seen": "2026-12-07T14:48:18.824762+00:00"
     },
     {
-      "id": "82db12c33fa2f287",
-      "title": "Site Reliability Engineer (DevOps)",
-      "company": "Jibble Group",
-      "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-05T15:20:04+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Site Reliability Engineer\"",
-        "title matches \"SRE\"",
-        "via alias \"Site Reliability Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago"
-      ],
-      "score": 70,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-05T17:48:58.038087+00:00"
-    },
-    {
       "id": "552df740a9a73847",
       "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
       "company": "Volga Partners",
@@ -200,7 +176,7 @@
         "title matches \"LLM Engineer\"",
         "via alias \"LLM Systems\"",
         "remote-friendly location",
-        "posted 24d ago"
+        "posted 25d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -234,6 +210,30 @@
       "first_seen": "2026-12-09T13:36:27.250590+00:00"
     },
     {
+      "id": "82db12c33fa2f287",
+      "title": "Site Reliability Engineer (DevOps)",
+      "company": "Jibble Group",
+      "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-05T15:20:04+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Site Reliability Engineer\"",
+        "title matches \"SRE\"",
+        "via alias \"Site Reliability Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago"
+      ],
+      "score": 65,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-05T17:48:58.038087+00:00"
+    },
+    {
       "id": "a1e7d7c3c01eeba3",
       "title": "Senior Staff Site Reliability Engineer",
       "company": "Ping Identity",
@@ -250,7 +250,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 8d ago",
+        "posted 9d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -300,7 +300,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 13d ago",
+        "posted 14d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -325,7 +325,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 19d ago"
+        "posted 20d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -349,7 +349,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 23d ago",
+        "posted 24d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -376,7 +376,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 16d ago"
+        "posted 17d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -403,7 +403,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 23d ago"
+        "posted 24d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -636,7 +636,7 @@
       "match_reasons": [
         "title matches \"SRE\"",
         "remote-friendly location",
-        "posted 0d ago",
+        "posted 1d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -683,7 +683,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 4d ago"
+        "posted 5d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -705,7 +705,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 4d ago"
+        "posted 5d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -750,7 +750,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 5d ago",
+        "posted 6d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -845,7 +845,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -871,7 +871,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -897,7 +897,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -940,7 +940,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 8d ago"
+        "posted 9d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1051,7 +1051,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 10d ago",
+        "posted 11d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1098,7 +1098,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1121,7 +1121,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1166,7 +1166,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 26d ago",
+        "posted 27d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1189,7 +1189,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 26d ago",
+        "posted 27d ago",
         "senior-leaning"
       ],
       "score": 45,
