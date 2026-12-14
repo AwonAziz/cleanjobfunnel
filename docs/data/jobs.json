@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:54:34.901718+00:00",
+  "generated_at": "2026-12-14T12:57:10.778411+00:00",
   "count": 55,
   "jobs": [
     {
@@ -123,7 +123,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 6d ago",
+        "posted 7d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -148,7 +148,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 6d ago",
+        "posted 7d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -176,7 +176,7 @@
         "title matches \"LLM Engineer\"",
         "via alias \"LLM Systems\"",
         "remote-friendly location",
-        "posted 25d ago"
+        "posted 26d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -275,7 +275,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 9d ago",
+        "posted 10d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -376,7 +376,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -403,7 +403,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 24d ago"
+        "posted 25d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -636,7 +636,7 @@
       "match_reasons": [
         "title matches \"SRE\"",
         "remote-friendly location",
-        "posted 1d ago",
+        "posted 2d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -660,7 +660,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Systems Engineer\"",
         "remote-friendly location",
-        "posted 4d ago",
+        "posted 5d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -705,7 +705,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 5d ago"
+        "posted 6d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -727,7 +727,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 5d ago",
+        "posted 6d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -773,58 +773,13 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 6d ago",
-        "senior-leaning"
-      ],
-      "score": 50,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-07T14:48:18.824762+00:00"
-    },
-    {
-      "id": "111d3ca700d1adc0",
-      "title": "Senior DevOps Engineer, EMEA",
-      "company": "Keeper Security",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-06T06:04:53+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"DevOps Engineer\"",
-        "remote-friendly location",
         "posted 7d ago",
         "senior-leaning"
       ],
       "score": 50,
       "is_senior": true,
       "also_on": [],
-      "first_seen": "2026-12-06T06:19:40.326580+00:00"
-    },
-    {
-      "id": "b947428be1d68cf0",
-      "title": "Research Engineer / Scientist, Pre-training",
-      "company": "Anthropic",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-06T06:04:09+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Research Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-06T06:19:40.326580+00:00"
+      "first_seen": "2026-12-07T14:48:18.824762+00:00"
     },
     {
       "id": "cbed1ca67501048d",
@@ -845,7 +800,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 18d ago"
+        "posted 19d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -871,7 +826,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 18d ago"
+        "posted 19d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -897,7 +852,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 18d ago"
+        "posted 19d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -924,6 +879,51 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-12T03:42:42.541025+00:00"
+    },
+    {
+      "id": "111d3ca700d1adc0",
+      "title": "Senior DevOps Engineer, EMEA",
+      "company": "Keeper Security",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-06T06:04:53+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"DevOps Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-06T06:19:40.326580+00:00"
+    },
+    {
+      "id": "b947428be1d68cf0",
+      "title": "Research Engineer / Scientist, Pre-training",
+      "company": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-06T06:04:09+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Research Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-06T06:19:40.326580+00:00"
     },
     {
       "id": "c5c5846d219dda8c",
@@ -962,7 +962,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -984,7 +984,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1006,7 +1006,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 10d ago"
+        "posted 11d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1028,7 +1028,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 10d ago"
+        "posted 11d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1074,7 +1074,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1144,7 +1144,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 23d ago"
+        "posted 24d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1214,7 +1214,7 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "remote-friendly location",
-        "posted 10d ago"
+        "posted 11d ago"
       ],
       "score": 45,
       "is_senior": false,
