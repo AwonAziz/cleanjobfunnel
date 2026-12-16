@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:57:55.960963+00:00",
+  "generated_at": "2026-12-16T15:54:17.672288+00:00",
   "count": 50,
   "jobs": [
     {
@@ -149,7 +149,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 8d ago",
+        "posted 9d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -174,7 +174,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 8d ago",
+        "posted 9d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -199,7 +199,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 10d ago"
+        "posted 11d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -248,7 +248,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -349,7 +349,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 19d ago"
+        "posted 20d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -376,12 +376,38 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 26d ago"
+        "posted 27d ago"
       ],
       "score": 60,
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-11-19T19:23:15.381774+00:00"
+    },
+    {
+      "id": "3d049023fdb682d1",
+      "title": "Manager, Forward Deployed Engineering - UAE",
+      "company": "OpenAI",
+      "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de",
+      "source": "ashby",
+      "tier": 1,
+      "location": "Abu Dhabi, UAE",
+      "group": "ai-native",
+      "posted_at": "2026-12-16T10:40:54.050000+00:00",
+      "salary": null,
+      "tags": [
+        "FullTime",
+        "Forward Deployed Engineering"
+      ],
+      "match_reasons": [
+        "title matches \"Forward Deployed Engineer\"",
+        "direct from company board",
+        "posted 0d ago",
+        "senior-leaning"
+      ],
+      "score": 55,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-16T15:54:17.672288+00:00"
     },
     {
       "id": "085401ac7f09a5f5",
@@ -614,36 +640,12 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 1d ago"
+        "posted 2d ago"
       ],
       "score": 50,
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-16T04:57:55.960963+00:00"
-    },
-    {
-      "id": "4431e55c9c59457d",
-      "title": "Senior Machine Learning Systems Engineer",
-      "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-09T06:03:54+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "via alias \"Systems Engineer\"",
-        "remote-friendly location",
-        "posted 6d ago",
-        "senior-leaning"
-      ],
-      "score": 50,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-09T13:36:27.250590+00:00"
     },
     {
       "id": "40e92ee499a54e48",
@@ -668,51 +670,6 @@
       "first_seen": "2026-12-09T01:27:51.631732+00:00"
     },
     {
-      "id": "aec91a0220ca6e91",
-      "title": "DevOps Engineer - AWS",
-      "company": "Intermedia",
-      "url": "https://weworkremotely.com/remote-jobs/intermedia-devops-engineer-aws?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-08T08:20:09+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"DevOps Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-08T15:40:27.549853+00:00"
-    },
-    {
-      "id": "b7fd954db4fc41ae",
-      "title": "Sr. DevOps Engineer 2  - Unite Services",
-      "company": "Intermedia",
-      "url": "https://weworkremotely.com/remote-jobs/intermedia-sr-devops-engineer-2-unite-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-08T08:00:11+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"DevOps Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago",
-        "senior-leaning"
-      ],
-      "score": 50,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-08T15:40:27.549853+00:00"
-    },
-    {
       "id": "0b7297ac987382af",
       "title": "Founding Backend Engineer (Go), Founding AI Engineer",
       "company": "Starloom AI",
@@ -729,7 +686,7 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "remote-friendly location",
-        "posted 0d ago"
+        "posted 1d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -755,7 +712,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 20d ago"
+        "posted 21d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -781,7 +738,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 20d ago"
+        "posted 21d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -807,7 +764,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 20d ago"
+        "posted 21d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -859,6 +816,51 @@
       "first_seen": "2026-12-12T03:42:42.541025+00:00"
     },
     {
+      "id": "aec91a0220ca6e91",
+      "title": "DevOps Engineer - AWS",
+      "company": "Intermedia",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-devops-engineer-aws?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-08T08:20:09+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"DevOps Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-08T15:40:27.549853+00:00"
+    },
+    {
+      "id": "b7fd954db4fc41ae",
+      "title": "Sr. DevOps Engineer 2  - Unite Services",
+      "company": "Intermedia",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-sr-devops-engineer-2-unite-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-08T08:00:11+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"DevOps Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-08T15:40:27.549853+00:00"
+    },
+    {
       "id": "b987e742911954d8",
       "title": "Senior Corporate Enterprise Platform Engineer, Windows",
       "company": "Dropbox",
@@ -896,7 +898,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 8d ago",
+        "posted 9d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -919,7 +921,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 9d ago",
+        "posted 10d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -942,7 +944,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 11d ago"
+        "posted 12d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -988,7 +990,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1058,7 +1060,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 25d ago"
+        "posted 26d ago"
       ],
       "score": 45,
       "is_senior": false,
