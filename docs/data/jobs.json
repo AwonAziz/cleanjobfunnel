@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:42:14.339684+00:00",
-  "count": 49,
+  "generated_at": "2026-12-16T04:57:55.960963+00:00",
+  "count": 50,
   "jobs": [
     {
       "id": "19d11853d84f8a59",
@@ -73,7 +73,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 4d ago",
+        "posted 5d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -98,7 +98,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 6d ago",
+        "posted 7d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -199,7 +199,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -223,7 +223,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 10d ago",
+        "posted 11d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -273,7 +273,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -298,7 +298,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 21d ago"
+        "posted 22d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -322,7 +322,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 25d ago",
+        "posted 26d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -349,7 +349,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 18d ago"
+        "posted 19d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -376,7 +376,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 25d ago"
+        "posted 26d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -595,6 +595,33 @@
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
     },
     {
+      "id": "0a04c9afe04550c8",
+      "title": "Platform Engineer",
+      "company": "Kagi",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+      "source": "remoteok",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-14T15:17:14+00:00",
+      "salary": "90k-140k",
+      "tags": [
+        "dev",
+        "engineer",
+        "programming",
+        "api"
+      ],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "remote-friendly location",
+        "posted 1d ago"
+      ],
+      "score": 50,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-16T04:57:55.960963+00:00"
+    },
+    {
       "id": "4431e55c9c59457d",
       "title": "Senior Machine Learning Systems Engineer",
       "company": "Reddit",
@@ -633,7 +660,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 6d ago"
+        "posted 7d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -686,51 +713,26 @@
       "first_seen": "2026-12-08T15:40:27.549853+00:00"
     },
     {
-      "id": "b987e742911954d8",
-      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-      "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-07T18:34:21+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago",
-        "senior-leaning"
-      ],
-      "score": 50,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-08T04:02:08.188674+00:00"
-    },
-    {
-      "id": "4236f0aed32e09c2",
-      "title": "Senior Infrastructure Engineer",
-      "company": "Revieve",
-      "url": "https://news.ycombinator.com/item?id=50889573",
+      "id": "0b7297ac987382af",
+      "title": "Founding Backend Engineer (Go), Founding AI Engineer",
+      "company": "Starloom AI",
+      "url": "https://news.ycombinator.com/item?id=50905278",
       "source": "hn_whoshiring",
       "tier": 2,
-      "location": "REMOTE",
+      "location": "REMOTE (worldwide)",
       "group": null,
-      "posted_at": "2026-12-14T13:25:11+00:00",
+      "posted_at": "2026-12-15T14:24:12+00:00",
       "salary": null,
       "tags": [
         "hacker-news"
       ],
       "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "via alias \"Infrastructure Engineer\"",
+        "title matches \"AI Engineer\"",
         "remote-friendly location",
-        "posted 0d ago",
-        "senior-leaning"
+        "posted 0d ago"
       ],
       "score": 50,
-      "is_senior": true,
+      "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-02T12:57:48.526785+00:00"
     },
@@ -753,7 +755,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 19d ago"
+        "posted 20d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -779,7 +781,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 19d ago"
+        "posted 20d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -805,7 +807,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 19d ago"
+        "posted 20d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -828,7 +830,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Systems Engineer\"",
         "remote-friendly location",
-        "posted 25d ago"
+        "posted 26d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -855,6 +857,29 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-12T03:42:42.541025+00:00"
+    },
+    {
+      "id": "b987e742911954d8",
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "company": "Dropbox",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-07T18:34:21+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-08T04:02:08.188674+00:00"
     },
     {
       "id": "568c35dc0782ed0c",
@@ -940,7 +965,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -987,7 +1012,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1010,7 +1035,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 17d ago",
+        "posted 18d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1055,7 +1080,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 28d ago",
+        "posted 29d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1078,7 +1103,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 28d ago",
+        "posted 29d ago",
         "senior-leaning"
       ],
       "score": 45,
