@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:45:27.876789+00:00",
+  "generated_at": "2026-12-18T21:41:07.383074+00:00",
   "count": 47,
   "jobs": [
     {
@@ -81,31 +81,6 @@
       "first_seen": "2026-12-16T22:56:03.463404+00:00"
     },
     {
-      "id": "02afe5237ce370f8",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Fastly",
-      "url": "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-10T18:34:35+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Site Reliability Engineer\"",
-        "title matches \"SRE\"",
-        "via alias \"Site Reliability Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago",
-        "senior-leaning"
-      ],
-      "score": 70,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-10T20:10:46.177557+00:00"
-    },
-    {
       "id": "d83a0886dfaf1875",
       "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
       "company": "ElevenLabs",
@@ -149,12 +124,37 @@
         "via alias \"Machine Learning Engineer\"",
         "title matches \"Machine Learning Engineer\"",
         "remote-friendly location",
-        "posted 28d ago"
+        "posted 29d ago"
       ],
       "score": 65,
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-17T20:58:55.170917+00:00"
+    },
+    {
+      "id": "02afe5237ce370f8",
+      "title": "Senior Site Reliability Engineer",
+      "company": "Fastly",
+      "url": "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-10T18:34:35+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Site Reliability Engineer\"",
+        "title matches \"SRE\"",
+        "via alias \"Site Reliability Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago",
+        "senior-leaning"
+      ],
+      "score": 65,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-10T20:10:46.177557+00:00"
     },
     {
       "id": "e9b1660aa39221b0",
@@ -199,7 +199,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 9d ago",
+        "posted 10d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -323,7 +323,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 18d ago",
+        "posted 19d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -348,7 +348,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 28d ago",
+        "posted 29d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -854,7 +854,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 10d ago",
+        "posted 11d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -946,7 +946,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -993,7 +993,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 17d ago",
+        "posted 18d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1016,7 +1016,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 20d ago",
+        "posted 21d ago",
         "senior-leaning"
       ],
       "score": 45,
