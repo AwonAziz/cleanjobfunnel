@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:03:44.068133+00:00",
+  "generated_at": "2026-12-19T06:28:28.786356+00:00",
   "count": 47,
   "jobs": [
     {
@@ -224,7 +224,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -249,7 +249,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -298,7 +298,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -620,33 +620,6 @@
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
     },
     {
-      "id": "0a04c9afe04550c8",
-      "title": "Platform Engineer",
-      "company": "Kagi",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
-      "source": "remoteok",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-14T15:17:14+00:00",
-      "salary": "90k-140k",
-      "tags": [
-        "dev",
-        "engineer",
-        "programming",
-        "api"
-      ],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "remote-friendly location",
-        "posted 4d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-16T04:57:55.960963+00:00"
-    },
-    {
       "id": "25feb18131d51e4c",
       "title": "Staff Platform Engineer",
       "company": "Ojin",
@@ -877,7 +850,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -900,7 +873,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -923,7 +896,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 14d ago"
+        "posted 15d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -969,7 +942,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 17d ago",
+        "posted 18d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1039,7 +1012,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 28d ago"
+        "posted 29d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1162,6 +1135,30 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
+    },
+    {
+      "id": "12bc59762c5f648f",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+      "source": "remoteok",
+      "tier": 2,
+      "location": "EMEA",
+      "group": null,
+      "posted_at": "2026-12-18T03:20:06+00:00",
+      "salary": null,
+      "tags": [
+        "programming"
+      ],
+      "match_reasons": [
+        "title matches \"AI Platform\"",
+        "posted 1d ago",
+        "senior-leaning"
+      ],
+      "score": 40,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-19T06:28:28.786356+00:00"
     }
   ]
 }
