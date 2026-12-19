@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:41:07.383074+00:00",
+  "generated_at": "2026-12-19T01:03:44.068133+00:00",
   "count": 47,
   "jobs": [
     {
@@ -787,7 +787,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 45,
       "is_senior": false,
