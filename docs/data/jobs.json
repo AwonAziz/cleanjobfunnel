@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T02:20:47.018860+00:00",
-  "count": 45,
+  "generated_at": "2026-12-20T08:29:18.505389+00:00",
+  "count": 44,
   "jobs": [
     {
       "id": "19d11853d84f8a59",
@@ -200,7 +200,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -225,7 +225,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -685,7 +685,7 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "remote-friendly location",
-        "posted 28d ago",
+        "posted 29d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -730,7 +730,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 11d ago"
+        "posted 12d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -752,7 +752,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -798,7 +798,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -821,7 +821,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 13d ago",
+        "posted 14d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -844,7 +844,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 15d ago"
+        "posted 16d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -890,7 +890,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 18d ago",
+        "posted 19d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -942,28 +942,6 @@
       ],
       "score": 45,
       "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-05T08:51:28.218371+00:00"
-    },
-    {
-      "id": "33e365e284afe03d",
-      "title": "Forward Deployed Engineer (SDEV)",
-      "company": "PagerDuty",
-      "url": "https://weworkremotely.com/remote-jobs/pagerduty-forward-deployed-engineer-sdev?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-11-20T06:01:06+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Forward Deployed Engineer\"",
-        "remote-friendly location",
-        "posted 29d ago"
-      ],
-      "score": 45,
-      "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-05T08:51:28.218371+00:00"
     },
@@ -1100,7 +1078,7 @@
       ],
       "match_reasons": [
         "title matches \"AI Platform\"",
-        "posted 1d ago",
+        "posted 2d ago",
         "senior-leaning"
       ],
       "score": 40,
