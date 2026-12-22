@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:52:29.686351+00:00",
+  "generated_at": "2026-12-22T13:39:05.091522+00:00",
   "count": 46,
   "jobs": [
     {
@@ -98,7 +98,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 0d ago"
+        "posted 1d ago"
       ],
       "score": 70,
       "is_senior": false,
@@ -146,7 +146,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 28d ago"
+        "posted 29d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -273,7 +273,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -298,7 +298,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -374,7 +374,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 25d ago"
+        "posted 26d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -399,7 +399,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 5d ago",
+        "posted 6d ago",
         "senior-leaning"
       ],
       "score": 55,
@@ -632,7 +632,7 @@
       "match_reasons": [
         "title matches \"LLM Engineer\"",
         "remote-friendly location",
-        "posted 2d ago"
+        "posted 3d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -656,7 +656,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 5d ago",
+        "posted 6d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -683,7 +683,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 26d ago"
+        "posted 27d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -709,7 +709,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 26d ago"
+        "posted 27d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -735,7 +735,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 26d ago"
+        "posted 27d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -779,7 +779,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 13d ago"
+        "posted 14d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -801,7 +801,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 13d ago",
+        "posted 14d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -847,7 +847,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -870,7 +870,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -893,7 +893,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -939,7 +939,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 20d ago",
+        "posted 21d ago",
         "senior-leaning"
       ],
       "score": 45,

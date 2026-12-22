@@ -1,476 +1,476 @@
 {
-  "generated_at": "2026-12-22T05:52:29.686351+00:00",
+  "generated_at": "2026-12-22T13:39:05.091522+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "ok": true,
-      "count": 892,
+      "count": 893,
       "error": null,
-      "duration_ms": 279
+      "duration_ms": 289
     },
     {
       "source": "Anthropic",
       "ok": true,
-      "count": 732,
+      "count": 731,
       "error": null,
-      "duration_ms": 573
+      "duration_ms": 506
     },
     {
       "source": "Scale AI",
       "ok": true,
       "count": 150,
       "error": null,
-      "duration_ms": 107
+      "duration_ms": 86
     },
     {
       "source": "Cohere",
       "ok": true,
       "count": 139,
       "error": null,
-      "duration_ms": 52
+      "duration_ms": 54
     },
     {
       "source": "Perplexity",
       "ok": true,
       "count": 151,
       "error": null,
-      "duration_ms": 294
+      "duration_ms": 295
     },
     {
       "source": "Cursor (Anysphere)",
       "ok": false,
       "count": 0,
       "error": "GET https://api.ashbyhq.com/posting-api/job-board/cursor -> HTTP 404",
-      "duration_ms": 275
+      "duration_ms": 264
     },
     {
       "source": "Cognition",
       "ok": true,
       "count": 181,
       "error": null,
-      "duration_ms": 364
+      "duration_ms": 342
     },
     {
       "source": "Sierra",
       "ok": true,
-      "count": 191,
+      "count": 194,
       "error": null,
-      "duration_ms": 284
+      "duration_ms": 316
     },
     {
       "source": "Harvey",
       "ok": true,
-      "count": 318,
+      "count": 317,
       "error": null,
-      "duration_ms": 338
+      "duration_ms": 313
     },
     {
       "source": "Glean",
       "ok": true,
-      "count": 113,
+      "count": 110,
       "error": null,
-      "duration_ms": 97
+      "duration_ms": 87
     },
     {
       "source": "Character",
       "ok": true,
       "count": 0,
       "error": null,
-      "duration_ms": 143
+      "duration_ms": 223
     },
     {
       "source": "Poolside",
       "ok": true,
       "count": 3,
       "error": null,
-      "duration_ms": 272
+      "duration_ms": 219
     },
     {
       "source": "Physical Intelligence",
       "ok": true,
       "count": 40,
       "error": null,
-      "duration_ms": 340
+      "duration_ms": 307
     },
     {
       "source": "Cartesia",
       "ok": true,
       "count": 22,
       "error": null,
-      "duration_ms": 298
+      "duration_ms": 295
     },
     {
       "source": "Deepgram",
       "ok": true,
       "count": 35,
       "error": null,
-      "duration_ms": 267
+      "duration_ms": 313
     },
     {
       "source": "ElevenLabs",
       "ok": true,
       "count": 79,
       "error": null,
-      "duration_ms": 304
+      "duration_ms": 297
     },
     {
       "source": "Suno",
       "ok": true,
       "count": 44,
       "error": null,
-      "duration_ms": 302
+      "duration_ms": 295
     },
     {
       "source": "Writer",
       "ok": true,
       "count": 47,
       "error": null,
-      "duration_ms": 291
+      "duration_ms": 301
     },
     {
       "source": "Synthesia",
       "ok": true,
       "count": 14,
       "error": null,
-      "duration_ms": 337
+      "duration_ms": 292
     },
     {
       "source": "Runway",
       "ok": true,
       "count": 3,
       "error": null,
-      "duration_ms": 253
+      "duration_ms": 404
     },
     {
       "source": "HeyGen",
       "ok": true,
       "count": 21,
       "error": null,
-      "duration_ms": 59
+      "duration_ms": 48
     },
     {
       "source": "Descript",
       "ok": true,
       "count": 13,
       "error": null,
-      "duration_ms": 299
+      "duration_ms": 300
     },
     {
       "source": "Letta",
       "ok": true,
       "count": 4,
       "error": null,
-      "duration_ms": 21
+      "duration_ms": 98
     },
     {
       "source": "Arize AI",
       "ok": true,
       "count": 16,
       "error": null,
-      "duration_ms": 282
+      "duration_ms": 223
     },
     {
       "source": "Databricks",
       "ok": true,
-      "count": 729,
+      "count": 725,
       "error": null,
-      "duration_ms": 510
+      "duration_ms": 544
     },
     {
       "source": "LangChain",
       "ok": true,
-      "count": 100,
+      "count": 99,
       "error": null,
-      "duration_ms": 41
+      "duration_ms": 40
     },
     {
       "source": "Modal",
       "ok": true,
       "count": 71,
       "error": null,
-      "duration_ms": 289
+      "duration_ms": 290
     },
     {
       "source": "Baseten",
       "ok": true,
       "count": 115,
       "error": null,
-      "duration_ms": 312
+      "duration_ms": 313
     },
     {
       "source": "Fireworks AI",
       "ok": true,
       "count": 99,
       "error": null,
-      "duration_ms": 297
+      "duration_ms": 293
     },
     {
       "source": "Together AI",
       "ok": true,
       "count": 81,
       "error": null,
-      "duration_ms": 72
+      "duration_ms": 58
     },
     {
       "source": "Cerebras",
       "ok": true,
       "count": 108,
       "error": null,
-      "duration_ms": 237
+      "duration_ms": 245
     },
     {
       "source": "Weaviate",
       "ok": true,
       "count": 1,
       "error": null,
-      "duration_ms": 267
+      "duration_ms": 274
     },
     {
       "source": "Pinecone",
       "ok": true,
       "count": 9,
       "error": null,
-      "duration_ms": 298
+      "duration_ms": 300
     },
     {
       "source": "Redis",
       "ok": true,
-      "count": 25,
+      "count": 26,
       "error": null,
-      "duration_ms": 343
+      "duration_ms": 305
     },
     {
       "source": "Confluent",
       "ok": true,
       "count": 0,
       "error": null,
-      "duration_ms": 255
+      "duration_ms": 293
     },
     {
       "source": "Temporal",
       "ok": true,
       "count": 98,
       "error": null,
-      "duration_ms": 328
+      "duration_ms": 321
     },
     {
       "source": "Supabase",
       "ok": true,
-      "count": 84,
+      "count": 83,
       "error": null,
-      "duration_ms": 291
+      "duration_ms": 301
     },
     {
       "source": "Stability AI",
       "ok": true,
       "count": 5,
       "error": null,
-      "duration_ms": 53
+      "duration_ms": 42
     },
     {
       "source": "DeepL",
       "ok": true,
       "count": 7,
       "error": null,
-      "duration_ms": 262
+      "duration_ms": 323
     },
     {
       "source": "Grafana Labs",
       "ok": true,
       "count": 104,
       "error": null,
-      "duration_ms": 162
+      "duration_ms": 82
     },
     {
       "source": "Datadog",
       "ok": true,
       "count": 395,
       "error": null,
-      "duration_ms": 329
+      "duration_ms": 374
     },
     {
       "source": "PagerDuty",
       "ok": true,
       "count": 44,
       "error": null,
-      "duration_ms": 244
+      "duration_ms": 200
     },
     {
       "source": "Elastic",
       "ok": true,
-      "count": 329,
+      "count": 328,
       "error": null,
-      "duration_ms": 380
+      "duration_ms": 435
     },
     {
       "source": "New Relic",
       "ok": true,
       "count": 40,
       "error": null,
-      "duration_ms": 157
+      "duration_ms": 165
     },
     {
       "source": "Honeycomb",
       "ok": true,
       "count": 13,
       "error": null,
-      "duration_ms": 285
+      "duration_ms": 372
     },
     {
       "source": "Kentik",
       "ok": true,
       "count": 0,
       "error": null,
-      "duration_ms": 313
+      "duration_ms": 210
     },
     {
       "source": "Cloudflare",
       "ok": true,
-      "count": 558,
+      "count": 556,
       "error": null,
-      "duration_ms": 561
+      "duration_ms": 588
     },
     {
       "source": "Stripe",
       "ok": true,
-      "count": 731,
+      "count": 732,
       "error": null,
-      "duration_ms": 213
+      "duration_ms": 263
     },
     {
       "source": "Vercel",
       "ok": true,
       "count": 81,
       "error": null,
-      "duration_ms": 159
+      "duration_ms": 99
     },
     {
       "source": "Figma",
       "ok": true,
       "count": 152,
       "error": null,
-      "duration_ms": 330
+      "duration_ms": 322
     },
     {
       "source": "Airtable",
       "ok": true,
       "count": 11,
       "error": null,
-      "duration_ms": 251
+      "duration_ms": 257
     },
     {
       "source": "PlanetScale",
       "ok": true,
       "count": 5,
       "error": null,
-      "duration_ms": 309
+      "duration_ms": 304
     },
     {
       "source": "MongoDB",
       "ok": true,
-      "count": 448,
+      "count": 449,
       "error": null,
-      "duration_ms": 432
+      "duration_ms": 462
     },
     {
       "source": "Ramp",
       "ok": true,
       "count": 181,
       "error": null,
-      "duration_ms": 64
+      "duration_ms": 65
     },
     {
       "source": "Linear",
       "ok": true,
       "count": 33,
       "error": null,
-      "duration_ms": 256
+      "duration_ms": 254
     },
     {
       "source": "Notion",
       "ok": true,
       "count": 176,
       "error": null,
-      "duration_ms": 532
+      "duration_ms": 337
     },
     {
       "source": "Thales",
       "ok": true,
       "count": 2,
       "error": null,
-      "duration_ms": 271
+      "duration_ms": 293
     },
     {
       "source": "Channable",
       "ok": true,
       "count": 8,
       "error": null,
-      "duration_ms": 637
+      "duration_ms": 279
     },
     {
       "source": "OneDome",
       "ok": true,
       "count": 15,
       "error": null,
-      "duration_ms": 135
+      "duration_ms": 207
     },
     {
       "source": "Personio",
       "ok": true,
-      "count": 68,
+      "count": 70,
       "error": null,
-      "duration_ms": 236
+      "duration_ms": 255
     },
     {
       "source": "Celus",
       "ok": true,
       "count": 3,
       "error": null,
-      "duration_ms": 604
+      "duration_ms": 296
     },
     {
       "source": "remoteok",
       "ok": true,
       "count": 99,
       "error": null,
-      "duration_ms": 634
+      "duration_ms": 686
     },
     {
       "source": "remotive [{'category': 'software-dev'}]",
       "ok": true,
       "count": 13,
       "error": null,
-      "duration_ms": 132
+      "duration_ms": 99
     },
     {
       "source": "himalayas",
       "ok": true,
       "count": 20,
       "error": null,
-      "duration_ms": 100
+      "duration_ms": 128
     },
     {
       "source": "workingnomads",
       "ok": true,
       "count": 39,
       "error": null,
-      "duration_ms": 338
+      "duration_ms": 722
     },
     {
       "source": "hn_whoshiring [{'threads': 1}]",
       "ok": true,
       "count": 205,
       "error": null,
-      "duration_ms": 790
+      "duration_ms": 1000
     },
     {
       "source": "weworkremotely",
       "ok": true,
-      "count": 202,
+      "count": 201,
       "error": null,
-      "duration_ms": 352
+      "duration_ms": 349
     }
   ],
-  "filtered_out": 8660,
+  "filtered_out": 8654,
   "merged_duplicates": 9
 }
