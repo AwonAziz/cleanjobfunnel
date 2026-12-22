@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T23:49:17.789378+00:00",
-  "count": 45,
+  "generated_at": "2026-12-22T05:52:29.686351+00:00",
+  "count": 46,
   "jobs": [
     {
       "id": "19d11853d84f8a59",
@@ -55,6 +55,31 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
+    },
+    {
+      "id": "ba8d6401471f9a31",
+      "title": "Staff Site Reliability Engineer",
+      "company": "Ping Identity",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-22T04:00:08+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Site Reliability Engineer\"",
+        "title matches \"SRE\"",
+        "via alias \"Site Reliability Engineer\"",
+        "remote-friendly location",
+        "posted 0d ago",
+        "senior-leaning"
+      ],
+      "score": 70,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-22T05:52:29.686351+00:00"
     },
     {
       "id": "d00998d1d5378b3c",
@@ -1102,7 +1127,7 @@
       ],
       "match_reasons": [
         "title matches \"AI Platform\"",
-        "posted 3d ago",
+        "posted 4d ago",
         "senior-leaning"
       ],
       "score": 40,
