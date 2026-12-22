@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:39:05.091522+00:00",
+  "generated_at": "2026-12-22T20:02:07.974389+00:00",
   "count": 46,
   "jobs": [
     {
@@ -122,7 +122,7 @@
         "via alias \"AI Systems\"",
         "title matches \"AI Systems\"",
         "remote-friendly location",
-        "posted 5d ago"
+        "posted 6d ago"
       ],
       "score": 70,
       "is_senior": false,
@@ -173,7 +173,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 3d ago"
+        "posted 4d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -197,7 +197,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 11d ago",
+        "posted 12d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -248,7 +248,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 13d ago",
+        "posted 14d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -323,7 +323,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 16d ago"
+        "posted 17d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -347,7 +347,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 22d ago",
+        "posted 23d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -566,32 +566,6 @@
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
     },
     {
-      "id": "40e0220372975f04",
-      "title": "Platform Engineer - Compute Capacity",
-      "company": "Supabase",
-      "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
-      "source": "ashby",
-      "tier": 1,
-      "location": "Remote, Global",
-      "group": "ml-platform",
-      "posted_at": "2026-09-02T10:03:09.472000+00:00",
-      "salary": null,
-      "tags": [
-        "FullTime",
-        "Engineering",
-        "Compute Capacity"
-      ],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "remote-friendly location",
-        "direct from company board"
-      ],
-      "score": 55,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-10-10T06:35:10.581342+00:00"
-    },
-    {
       "id": "07f310262c3f8779",
       "title": "Platform Engineer, Edge & Networking",
       "company": "Supabase",
@@ -743,6 +717,28 @@
       "first_seen": "2026-11-25T12:27:18.414197+00:00"
     },
     {
+      "id": "a0985954cb48a8ed",
+      "title": "DevOps Engineer (Observability)",
+      "company": "Twilio",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-11-24T18:32:02+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"DevOps Engineer\"",
+        "remote-friendly location",
+        "posted 28d ago"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-22T20:02:07.974389+00:00"
+    },
+    {
       "id": "40e92ee499a54e48",
       "title": "Cloud DevOps Engineer",
       "company": "AppGate Cybersecurity, Inc.",
@@ -824,7 +820,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 14d ago",
+        "posted 15d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -916,7 +912,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 19d ago",
+        "posted 20d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -963,7 +959,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 21d ago",
+        "posted 22d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -986,7 +982,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 24d ago",
+        "posted 25d ago",
         "senior-leaning"
       ],
       "score": 45,
