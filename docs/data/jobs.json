@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:02:07.974389+00:00",
+  "generated_at": "2026-12-23T00:34:14.439670+00:00",
   "count": 46,
   "jobs": [
     {
@@ -592,6 +592,29 @@
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
     },
     {
+      "id": "19fa41a2ce4bbb7c",
+      "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
+      "company": "Unisys",
+      "url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-22T23:00:21+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "via alias \"Systems Engineer\"",
+        "remote-friendly location",
+        "posted 0d ago"
+      ],
+      "score": 50,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-23T00:34:14.439670+00:00"
+    },
+    {
       "id": "6e26a3dd93122024",
       "title": "LLM Engineer — Post-Training (Remote - Turkey)",
       "company": "EverAI",
@@ -753,7 +776,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 13d ago"
+        "posted 14d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1106,30 +1129,6 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
-    },
-    {
-      "id": "12bc59762c5f648f",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "company": "GitLab",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-      "source": "remoteok",
-      "tier": 2,
-      "location": "EMEA",
-      "group": null,
-      "posted_at": "2026-12-18T03:20:06+00:00",
-      "salary": null,
-      "tags": [
-        "programming"
-      ],
-      "match_reasons": [
-        "title matches \"AI Platform\"",
-        "posted 4d ago",
-        "senior-leaning"
-      ],
-      "score": 40,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-19T06:28:28.786356+00:00"
     }
   ]
 }
