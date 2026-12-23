@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:34:14.439670+00:00",
+  "generated_at": "2026-12-23T06:31:33.085476+00:00",
   "count": 46,
   "jobs": [
     {
@@ -73,7 +73,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 0d ago",
+        "posted 1d ago",
         "senior-leaning"
       ],
       "score": 70,
@@ -128,30 +128,6 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-16T22:56:03.463404+00:00"
-    },
-    {
-      "id": "61e189b9995656c4",
-      "title": "Site Reliability Engineer",
-      "company": "BeyondTrust",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-11-23T06:01:59+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Site Reliability Engineer\"",
-        "title matches \"SRE\"",
-        "via alias \"Site Reliability Engineer\"",
-        "remote-friendly location",
-        "posted 29d ago"
-      ],
-      "score": 65,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-21T23:49:17.789378+00:00"
     },
     {
       "id": "d83a0886dfaf1875",
@@ -273,7 +249,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -298,7 +274,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -740,6 +716,29 @@
       "first_seen": "2026-11-25T12:27:18.414197+00:00"
     },
     {
+      "id": "b53d1a86486e00ad",
+      "title": "Principal Engineer, AI Platform",
+      "company": "Pinterest",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-11-24T18:32:37+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"AI Platform\"",
+        "remote-friendly location",
+        "posted 28d ago",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-23T06:31:33.085476+00:00"
+    },
+    {
       "id": "a0985954cb48a8ed",
       "title": "DevOps Engineer (Observability)",
       "company": "Twilio",
@@ -866,7 +865,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -889,7 +888,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 16d ago",
+        "posted 17d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -912,7 +911,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 18d ago"
+        "posted 19d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -958,7 +957,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 21d ago",
+        "posted 22d ago",
         "senior-leaning"
       ],
       "score": 45,
