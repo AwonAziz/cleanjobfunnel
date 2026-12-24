@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:41:45.123109+00:00",
-  "count": 48,
+  "generated_at": "2026-12-24T20:29:30.834578+00:00",
+  "count": 47,
   "jobs": [
     {
       "id": "19d11853d84f8a59",
@@ -106,30 +106,6 @@
       "first_seen": "2026-12-21T17:39:49.570299+00:00"
     },
     {
-      "id": "e7fb6d9988502a29",
-      "title": "GTM AI Systems, Revenue Ops",
-      "company": "TRM Labs",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-16T17:00:30+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"AI Platform\"",
-        "via alias \"AI Systems\"",
-        "title matches \"AI Systems\"",
-        "remote-friendly location",
-        "posted 7d ago"
-      ],
-      "score": 70,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-16T22:56:03.463404+00:00"
-    },
-    {
       "id": "6af287212b9294a7",
       "title": "Senior Staff Machine Learning Engineer, Trust",
       "company": "Airbnb",
@@ -207,6 +183,30 @@
       "first_seen": "2026-12-18T17:45:27.876789+00:00"
     },
     {
+      "id": "e7fb6d9988502a29",
+      "title": "GTM AI Systems, Revenue Ops",
+      "company": "TRM Labs",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-16T17:00:30+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"AI Platform\"",
+        "via alias \"AI Systems\"",
+        "title matches \"AI Systems\"",
+        "remote-friendly location",
+        "posted 8d ago"
+      ],
+      "score": 65,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-16T22:56:03.463404+00:00"
+    },
+    {
       "id": "02afe5237ce370f8",
       "title": "Senior Site Reliability Engineer",
       "company": "Fastly",
@@ -223,7 +223,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 13d ago",
+        "posted 14d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -274,7 +274,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -349,7 +349,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 18d ago"
+        "posted 19d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -373,7 +373,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 24d ago",
+        "posted 25d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -565,26 +565,52 @@
       "first_seen": "2026-10-10T06:35:10.581342+00:00"
     },
     {
-      "id": "d396daed8ecb2506",
-      "title": "DevOps Engineer (Remote)",
-      "company": "CrowdStrike",
-      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "id": "7fe2c81619f3427d",
+      "title": "Senior Production Engineer, Object Store - DGX Cloud",
+      "company": "NVIDIA",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "weworkremotely",
       "tier": 2,
       "location": "Remote",
       "group": null,
-      "posted_at": "2026-12-24T14:00:23+00:00",
+      "posted_at": "2026-12-24T17:20:21+00:00",
       "salary": null,
       "tags": [],
       "match_reasons": [
-        "title matches \"DevOps Engineer\"",
+        "title matches \"Platform Engineer\"",
+        "via alias \"Production Engineer\"",
         "remote-friendly location",
-        "posted 0d ago"
+        "posted 0d ago",
+        "senior-leaning"
       ],
       "score": 50,
-      "is_senior": false,
+      "is_senior": true,
       "also_on": [],
-      "first_seen": "2026-12-24T14:41:45.123109+00:00"
+      "first_seen": "2026-12-24T20:29:30.834578+00:00"
+    },
+    {
+      "id": "29ff6fef850a7106",
+      "title": "Senior Systems Engineer -- Agentic AI",
+      "company": "NVIDIA",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-24T16:40:22+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "via alias \"Systems Engineer\"",
+        "remote-friendly location",
+        "posted 0d ago",
+        "senior-leaning"
+      ],
+      "score": 50,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2026-12-24T20:29:30.834578+00:00"
     },
     {
       "id": "19fa41a2ce4bbb7c",
@@ -736,51 +762,6 @@
       "first_seen": "2026-11-25T12:27:18.414197+00:00"
     },
     {
-      "id": "b53d1a86486e00ad",
-      "title": "Principal Engineer, AI Platform",
-      "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-11-24T18:32:37+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"AI Platform\"",
-        "remote-friendly location",
-        "posted 29d ago",
-        "senior-leaning"
-      ],
-      "score": 45,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2026-12-23T06:31:33.085476+00:00"
-    },
-    {
-      "id": "a0985954cb48a8ed",
-      "title": "DevOps Engineer (Observability)",
-      "company": "Twilio",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-11-24T18:32:02+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"DevOps Engineer\"",
-        "remote-friendly location",
-        "posted 29d ago"
-      ],
-      "score": 45,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-22T20:02:07.974389+00:00"
-    },
-    {
       "id": "40e92ee499a54e48",
       "title": "Cloud DevOps Engineer",
       "company": "AppGate Cybersecurity, Inc.",
@@ -862,7 +843,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 16d ago",
+        "posted 17d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -954,7 +935,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 21d ago",
+        "posted 22d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1001,7 +982,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 23d ago",
+        "posted 24d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1024,7 +1005,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 26d ago",
+        "posted 27d ago",
         "senior-leaning"
       ],
       "score": 45,
