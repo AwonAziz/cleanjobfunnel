@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:29:30.834578+00:00",
+  "generated_at": "2026-12-25T00:43:29.771710+00:00",
   "count": 47,
   "jobs": [
     {
@@ -628,7 +628,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Systems Engineer\"",
         "remote-friendly location",
-        "posted 1d ago"
+        "posted 2d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -776,7 +776,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 15d ago"
+        "posted 16d ago"
       ],
       "score": 45,
       "is_senior": false,
