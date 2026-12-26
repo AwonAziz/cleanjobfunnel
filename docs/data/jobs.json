@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:44:04.581435+00:00",
+  "generated_at": "2026-12-26T18:40:11.866981+00:00",
   "count": 48,
   "jobs": [
     {
@@ -106,33 +106,6 @@
       "first_seen": "2026-12-21T17:39:49.570299+00:00"
     },
     {
-      "id": "d83a0886dfaf1875",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "company": "ElevenLabs",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-      "source": "ashby",
-      "tier": 1,
-      "location": "Remote",
-      "group": "ai-native",
-      "posted_at": "2026-12-18T14:30:21.279000+00:00",
-      "salary": null,
-      "tags": [
-        "FullTime",
-        "Engineering & Product",
-        "Core Platform"
-      ],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "remote-friendly location",
-        "direct from company board",
-        "posted 7d ago"
-      ],
-      "score": 65,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-18T17:45:27.876789+00:00"
-    },
-    {
       "id": "e7fb6d9988502a29",
       "title": "GTM AI Systems, Revenue Ops",
       "company": "TRM Labs",
@@ -149,7 +122,7 @@
         "via alias \"AI Systems\"",
         "title matches \"AI Systems\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -173,7 +146,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 15d ago",
+        "posted 16d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -224,7 +197,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 17d ago",
+        "posted 18d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -299,7 +272,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 20d ago"
+        "posted 21d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -323,13 +296,40 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineering\"",
         "remote-friendly location",
-        "posted 26d ago",
+        "posted 27d ago",
         "senior-leaning"
       ],
       "score": 65,
       "is_senior": true,
       "also_on": [],
       "first_seen": "2026-12-05T08:51:28.218371+00:00"
+    },
+    {
+      "id": "d83a0886dfaf1875",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "company": "ElevenLabs",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+      "source": "ashby",
+      "tier": 1,
+      "location": "Remote",
+      "group": "ai-native",
+      "posted_at": "2026-12-18T14:30:21.279000+00:00",
+      "salary": null,
+      "tags": [
+        "FullTime",
+        "Engineering & Product",
+        "Core Platform"
+      ],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "remote-friendly location",
+        "direct from company board",
+        "posted 8d ago"
+      ],
+      "score": 60,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-18T17:45:27.876789+00:00"
     },
     {
       "id": "975475ae59a68fc0",
@@ -575,7 +575,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Production Engineer\"",
         "remote-friendly location",
-        "posted 1d ago",
+        "posted 2d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -599,7 +599,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Systems Engineer\"",
         "remote-friendly location",
-        "posted 1d ago",
+        "posted 2d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -782,7 +782,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 18d ago",
+        "posted 19d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -874,7 +874,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability\"",
         "remote-friendly location",
-        "posted 23d ago",
+        "posted 24d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -921,7 +921,7 @@
         "title matches \"Platform Engineer\"",
         "via alias \"Infrastructure Engineer\"",
         "remote-friendly location",
-        "posted 25d ago",
+        "posted 26d ago",
         "senior-leaning"
       ],
       "score": 45,
