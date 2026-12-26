@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:37:35.410843+00:00",
+  "generated_at": "2026-12-26T13:44:04.581435+00:00",
   "count": 48,
   "jobs": [
     {
@@ -98,7 +98,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 4d ago"
+        "posted 5d ago"
       ],
       "score": 70,
       "is_senior": false,
@@ -350,7 +350,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 29d ago"
+        "posted 30d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -529,7 +529,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 0d ago"
+        "posted 1d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -551,7 +551,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 0d ago",
+        "posted 1d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -645,7 +645,7 @@
       "match_reasons": [
         "title matches \"LLM Engineer\"",
         "remote-friendly location",
-        "posted 6d ago"
+        "posted 7d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -670,91 +670,13 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 9d ago",
+        "posted 10d ago",
         "senior-leaning"
       ],
       "score": 50,
       "is_senior": true,
       "also_on": [],
       "first_seen": "2026-12-16T15:54:17.672288+00:00"
-    },
-    {
-      "id": "cbed1ca67501048d",
-      "title": "Forward Deployed Engineer - Doha",
-      "company": "Cognition",
-      "url": "https://jobs.ashbyhq.com/cognition/9fe1f2b9-8fda-4ae2-98c2-afbd670fb90e",
-      "source": "ashby",
-      "tier": 1,
-      "location": "Doha",
-      "group": "ai-native",
-      "posted_at": "2026-11-25T11:02:13.137000+00:00",
-      "salary": null,
-      "tags": [
-        "FullTime",
-        "Customer Engineering",
-        "Deployed Engineer"
-      ],
-      "match_reasons": [
-        "title matches \"Forward Deployed Engineer\"",
-        "direct from company board",
-        "posted 30d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-11-25T12:27:18.414197+00:00"
-    },
-    {
-      "id": "cbafd29a29a5a064",
-      "title": "Forward Deployed Engineer - Dubai",
-      "company": "Cognition",
-      "url": "https://jobs.ashbyhq.com/cognition/3e6e7519-b71a-45e9-a913-4a17d8741688",
-      "source": "ashby",
-      "tier": 1,
-      "location": "Dubai",
-      "group": "ai-native",
-      "posted_at": "2026-11-25T11:07:21.885000+00:00",
-      "salary": null,
-      "tags": [
-        "FullTime",
-        "Customer Engineering",
-        "Deployed Engineer"
-      ],
-      "match_reasons": [
-        "title matches \"Forward Deployed Engineer\"",
-        "direct from company board",
-        "posted 30d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-11-25T12:27:18.414197+00:00"
-    },
-    {
-      "id": "9bad24f180683b4a",
-      "title": "Forward Deployed Engineer - MENA",
-      "company": "Cognition",
-      "url": "https://jobs.ashbyhq.com/cognition/0ad5c578-71c4-47aa-b0b3-6c79a6343c96",
-      "source": "ashby",
-      "tier": 1,
-      "location": "Riyadh",
-      "group": "ai-native",
-      "posted_at": "2026-11-25T11:08:11.604000+00:00",
-      "salary": null,
-      "tags": [
-        "FullTime",
-        "Customer Engineering",
-        "Deployed Engineer"
-      ],
-      "match_reasons": [
-        "title matches \"Forward Deployed Engineer\"",
-        "direct from company board",
-        "posted 30d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-11-25T12:27:18.414197+00:00"
     },
     {
       "id": "c467634f72cd3dfe",
@@ -771,7 +693,7 @@
       "match_reasons": [
         "title matches \"Applied Scientist\"",
         "remote-friendly location",
-        "posted 28d ago"
+        "posted 29d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -815,7 +737,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 17d ago"
+        "posted 18d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -837,7 +759,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 17d ago",
+        "posted 18d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -1047,12 +969,87 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "remote-friendly location",
-        "posted 22d ago"
+        "posted 23d ago"
       ],
       "score": 45,
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-02T12:57:48.526785+00:00"
+    },
+    {
+      "id": "cbed1ca67501048d",
+      "title": "Forward Deployed Engineer - Doha",
+      "company": "Cognition",
+      "url": "https://jobs.ashbyhq.com/cognition/9fe1f2b9-8fda-4ae2-98c2-afbd670fb90e",
+      "source": "ashby",
+      "tier": 1,
+      "location": "Doha",
+      "group": "ai-native",
+      "posted_at": "2026-11-25T11:02:13.137000+00:00",
+      "salary": null,
+      "tags": [
+        "FullTime",
+        "Customer Engineering",
+        "Deployed Engineer"
+      ],
+      "match_reasons": [
+        "title matches \"Forward Deployed Engineer\"",
+        "direct from company board"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-11-25T12:27:18.414197+00:00"
+    },
+    {
+      "id": "cbafd29a29a5a064",
+      "title": "Forward Deployed Engineer - Dubai",
+      "company": "Cognition",
+      "url": "https://jobs.ashbyhq.com/cognition/3e6e7519-b71a-45e9-a913-4a17d8741688",
+      "source": "ashby",
+      "tier": 1,
+      "location": "Dubai",
+      "group": "ai-native",
+      "posted_at": "2026-11-25T11:07:21.885000+00:00",
+      "salary": null,
+      "tags": [
+        "FullTime",
+        "Customer Engineering",
+        "Deployed Engineer"
+      ],
+      "match_reasons": [
+        "title matches \"Forward Deployed Engineer\"",
+        "direct from company board"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-11-25T12:27:18.414197+00:00"
+    },
+    {
+      "id": "9bad24f180683b4a",
+      "title": "Forward Deployed Engineer - MENA",
+      "company": "Cognition",
+      "url": "https://jobs.ashbyhq.com/cognition/0ad5c578-71c4-47aa-b0b3-6c79a6343c96",
+      "source": "ashby",
+      "tier": 1,
+      "location": "Riyadh",
+      "group": "ai-native",
+      "posted_at": "2026-11-25T11:08:11.604000+00:00",
+      "salary": null,
+      "tags": [
+        "FullTime",
+        "Customer Engineering",
+        "Deployed Engineer"
+      ],
+      "match_reasons": [
+        "title matches \"Forward Deployed Engineer\"",
+        "direct from company board"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-11-25T12:27:18.414197+00:00"
     },
     {
       "id": "075709a517b15ab2",
