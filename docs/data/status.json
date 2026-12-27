@@ -1,103 +1,103 @@
 {
-  "generated_at": "2026-12-27T15:38:14.628388+00:00",
+  "generated_at": "2026-12-27T20:02:22.704524+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "ok": true,
-      "count": 878,
+      "count": 877,
       "error": null,
-      "duration_ms": 309
+      "duration_ms": 244
     },
     {
       "source": "Anthropic",
-      "ok": true,
-      "count": 738,
-      "error": null,
-      "duration_ms": 419
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/anthropic/jobs?content=true (Caused by ResponseError('too many 429 error responses'))",
+      "duration_ms": 6169
     },
     {
       "source": "Scale AI",
-      "ok": true,
-      "count": 150,
-      "error": null,
-      "duration_ms": 96
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/scaleai/jobs?content=true (Caused by ResponseError('too many 429 error responses'))",
+      "duration_ms": 6118
     },
     {
       "source": "Cohere",
       "ok": true,
       "count": 141,
       "error": null,
-      "duration_ms": 56
+      "duration_ms": 54
     },
     {
       "source": "Perplexity",
       "ok": true,
       "count": 153,
       "error": null,
-      "duration_ms": 305
+      "duration_ms": 298
     },
     {
       "source": "Cursor (Anysphere)",
       "ok": false,
       "count": 0,
       "error": "GET https://api.ashbyhq.com/posting-api/job-board/cursor -> HTTP 404",
-      "duration_ms": 251
+      "duration_ms": 261
     },
     {
       "source": "Cognition",
       "ok": true,
       "count": 188,
       "error": null,
-      "duration_ms": 358
+      "duration_ms": 339
     },
     {
       "source": "Sierra",
       "ok": true,
       "count": 195,
       "error": null,
-      "duration_ms": 301
+      "duration_ms": 306
     },
     {
       "source": "Harvey",
       "ok": true,
       "count": 329,
       "error": null,
-      "duration_ms": 495
+      "duration_ms": 329
     },
     {
       "source": "Glean",
-      "ok": true,
-      "count": 111,
-      "error": null,
-      "duration_ms": 97
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/gleanwork/jobs?content=true (Caused by ResponseError('too many 429 error responses'))",
+      "duration_ms": 6144
     },
     {
       "source": "Character",
       "ok": true,
       "count": 0,
       "error": null,
-      "duration_ms": 16
+      "duration_ms": 13
     },
     {
       "source": "Poolside",
       "ok": true,
       "count": 3,
       "error": null,
-      "duration_ms": 297
+      "duration_ms": 301
     },
     {
       "source": "Physical Intelligence",
       "ok": true,
       "count": 40,
       "error": null,
-      "duration_ms": 309
+      "duration_ms": 306
     },
     {
       "source": "Cartesia",
       "ok": true,
       "count": 22,
       "error": null,
-      "duration_ms": 298
+      "duration_ms": 299
     },
     {
       "source": "Deepgram",
@@ -111,252 +111,252 @@
       "ok": true,
       "count": 66,
       "error": null,
-      "duration_ms": 415
+      "duration_ms": 302
     },
     {
       "source": "Suno",
       "ok": true,
       "count": 44,
       "error": null,
-      "duration_ms": 187
+      "duration_ms": 297
     },
     {
       "source": "Writer",
       "ok": true,
       "count": 46,
       "error": null,
-      "duration_ms": 296
+      "duration_ms": 298
     },
     {
       "source": "Synthesia",
       "ok": true,
       "count": 14,
       "error": null,
-      "duration_ms": 381
+      "duration_ms": 295
     },
     {
       "source": "Runway",
       "ok": true,
       "count": 3,
       "error": null,
-      "duration_ms": 205
+      "duration_ms": 295
     },
     {
       "source": "HeyGen",
-      "ok": true,
-      "count": 22,
-      "error": null,
-      "duration_ms": 49
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/heygen/jobs?content=true (Caused by ResponseError('too many 429 error responses'))",
+      "duration_ms": 6166
     },
     {
       "source": "Descript",
-      "ok": true,
-      "count": 14,
-      "error": null,
-      "duration_ms": 302
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/descript/jobs?content=true (Caused by ResponseError('too many 429 error responses'))",
+      "duration_ms": 6129
     },
     {
       "source": "Letta",
       "ok": true,
       "count": 4,
       "error": null,
-      "duration_ms": 12
+      "duration_ms": 13
     },
     {
       "source": "Arize AI",
       "ok": true,
       "count": 16,
       "error": null,
-      "duration_ms": 290
+      "duration_ms": 6142
     },
     {
       "source": "Databricks",
       "ok": true,
-      "count": 717,
+      "count": 716,
       "error": null,
-      "duration_ms": 545
+      "duration_ms": 309
     },
     {
       "source": "LangChain",
       "ok": true,
       "count": 99,
       "error": null,
-      "duration_ms": 42
+      "duration_ms": 43
     },
     {
       "source": "Modal",
       "ok": true,
       "count": 73,
       "error": null,
-      "duration_ms": 289
+      "duration_ms": 285
     },
     {
       "source": "Baseten",
       "ok": true,
       "count": 118,
       "error": null,
-      "duration_ms": 316
+      "duration_ms": 309
     },
     {
       "source": "Fireworks AI",
       "ok": true,
       "count": 101,
       "error": null,
-      "duration_ms": 294
+      "duration_ms": 301
     },
     {
       "source": "Together AI",
       "ok": true,
       "count": 81,
       "error": null,
-      "duration_ms": 66
+      "duration_ms": 108
     },
     {
       "source": "Cerebras",
       "ok": true,
       "count": 109,
       "error": null,
-      "duration_ms": 235
+      "duration_ms": 195
     },
     {
       "source": "Weaviate",
       "ok": true,
       "count": 1,
       "error": null,
-      "duration_ms": 363
+      "duration_ms": 272
     },
     {
       "source": "Pinecone",
       "ok": true,
       "count": 10,
       "error": null,
-      "duration_ms": 213
+      "duration_ms": 303
     },
     {
       "source": "Redis",
       "ok": true,
       "count": 26,
       "error": null,
-      "duration_ms": 300
+      "duration_ms": 301
     },
     {
       "source": "Confluent",
       "ok": true,
       "count": 0,
       "error": null,
-      "duration_ms": 293
+      "duration_ms": 295
     },
     {
       "source": "Temporal",
       "ok": true,
       "count": 98,
       "error": null,
-      "duration_ms": 326
+      "duration_ms": 325
     },
     {
       "source": "Supabase",
       "ok": true,
       "count": 77,
       "error": null,
-      "duration_ms": 292
+      "duration_ms": 294
     },
     {
       "source": "Stability AI",
       "ok": true,
       "count": 5,
       "error": null,
-      "duration_ms": 43
+      "duration_ms": 39
     },
     {
       "source": "DeepL",
       "ok": true,
       "count": 7,
       "error": null,
-      "duration_ms": 238
+      "duration_ms": 242
     },
     {
       "source": "Grafana Labs",
       "ok": true,
       "count": 97,
       "error": null,
-      "duration_ms": 99
+      "duration_ms": 117
     },
     {
       "source": "Datadog",
       "ok": true,
       "count": 375,
       "error": null,
-      "duration_ms": 401
+      "duration_ms": 375
     },
     {
       "source": "PagerDuty",
       "ok": true,
       "count": 47,
       "error": null,
-      "duration_ms": 191
+      "duration_ms": 239
     },
     {
       "source": "Elastic",
       "ok": true,
-      "count": 316,
+      "count": 315,
       "error": null,
-      "duration_ms": 417
+      "duration_ms": 390
     },
     {
       "source": "New Relic",
       "ok": true,
       "count": 33,
       "error": null,
-      "duration_ms": 167
+      "duration_ms": 160
     },
     {
       "source": "Honeycomb",
       "ok": true,
       "count": 13,
       "error": null,
-      "duration_ms": 313
+      "duration_ms": 286
     },
     {
       "source": "Kentik",
       "ok": true,
       "count": 0,
       "error": null,
-      "duration_ms": 272
+      "duration_ms": 286
     },
     {
       "source": "Cloudflare",
       "ok": true,
-      "count": 541,
+      "count": 540,
       "error": null,
-      "duration_ms": 711
+      "duration_ms": 578
     },
     {
       "source": "Stripe",
       "ok": true,
       "count": 722,
       "error": null,
-      "duration_ms": 233
+      "duration_ms": 239
     },
     {
       "source": "Vercel",
       "ok": true,
       "count": 81,
       "error": null,
-      "duration_ms": 135
+      "duration_ms": 125
     },
     {
       "source": "Figma",
       "ok": true,
       "count": 152,
       "error": null,
-      "duration_ms": 392
+      "duration_ms": 347
     },
     {
       "source": "Airtable",
       "ok": true,
       "count": 10,
       "error": null,
-      "duration_ms": 189
+      "duration_ms": 231
     },
     {
       "source": "PlanetScale",
@@ -370,107 +370,107 @@
       "ok": true,
       "count": 441,
       "error": null,
-      "duration_ms": 461
+      "duration_ms": 456
     },
     {
       "source": "Ramp",
       "ok": true,
       "count": 178,
       "error": null,
-      "duration_ms": 68
+      "duration_ms": 60
     },
     {
       "source": "Linear",
       "ok": true,
       "count": 30,
       "error": null,
-      "duration_ms": 251
+      "duration_ms": 262
     },
     {
       "source": "Notion",
       "ok": true,
       "count": 174,
       "error": null,
-      "duration_ms": 349
+      "duration_ms": 337
     },
     {
       "source": "Thales",
       "ok": true,
       "count": 2,
       "error": null,
-      "duration_ms": 288
+      "duration_ms": 251
     },
     {
       "source": "Channable",
       "ok": true,
       "count": 8,
       "error": null,
-      "duration_ms": 705
+      "duration_ms": 236
     },
     {
       "source": "OneDome",
       "ok": true,
       "count": 16,
       "error": null,
-      "duration_ms": 159
+      "duration_ms": 121
     },
     {
       "source": "Personio",
       "ok": true,
       "count": 68,
       "error": null,
-      "duration_ms": 232
+      "duration_ms": 68
     },
     {
       "source": "Celus",
       "ok": true,
       "count": 3,
       "error": null,
-      "duration_ms": 201
+      "duration_ms": 76
     },
     {
       "source": "remoteok",
       "ok": true,
       "count": 100,
       "error": null,
-      "duration_ms": 542
+      "duration_ms": 464
     },
     {
       "source": "remotive [{'category': 'software-dev'}]",
       "ok": true,
       "count": 11,
       "error": null,
-      "duration_ms": 91
+      "duration_ms": 73
     },
     {
       "source": "himalayas",
       "ok": true,
       "count": 20,
       "error": null,
-      "duration_ms": 146
+      "duration_ms": 96
     },
     {
       "source": "workingnomads",
       "ok": true,
-      "count": 35,
+      "count": 34,
       "error": null,
-      "duration_ms": 470
+      "duration_ms": 608
     },
     {
       "source": "hn_whoshiring [{'threads': 1}]",
       "ok": true,
       "count": 203,
       "error": null,
-      "duration_ms": 947
+      "duration_ms": 11668
     },
     {
       "source": "weworkremotely",
       "ok": true,
-      "count": 183,
+      "count": 181,
       "error": null,
-      "duration_ms": 354
+      "duration_ms": 356
     }
   ],
-  "filtered_out": 8542,
+  "filtered_out": 7503,
   "merged_duplicates": 9
 }
