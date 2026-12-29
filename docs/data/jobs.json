@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:55:42.304399+00:00",
+  "generated_at": "2026-12-29T16:17:27.487801+00:00",
   "count": 48,
   "jobs": [
     {
@@ -82,30 +82,6 @@
       "first_seen": "2026-12-22T05:52:29.686351+00:00"
     },
     {
-      "id": "d00998d1d5378b3c",
-      "title": "Site Reliability Engineer",
-      "company": "Red Hat",
-      "url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-21T12:07:41+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Site Reliability Engineer\"",
-        "title matches \"SRE\"",
-        "via alias \"Site Reliability Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago"
-      ],
-      "score": 70,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-21T17:39:49.570299+00:00"
-    },
-    {
       "id": "624c6d532af2a96a",
       "title": "Staff Site Reliability Engineer",
       "company": "BeyondTrust",
@@ -155,6 +131,30 @@
       "is_senior": false,
       "also_on": [],
       "first_seen": "2026-12-28T00:01:41.325555+00:00"
+    },
+    {
+      "id": "d00998d1d5378b3c",
+      "title": "Site Reliability Engineer",
+      "company": "Red Hat",
+      "url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-21T12:07:41+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Site Reliability Engineer\"",
+        "title matches \"SRE\"",
+        "via alias \"Site Reliability Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago"
+      ],
+      "score": 65,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-21T17:39:49.570299+00:00"
     },
     {
       "id": "e7fb6d9988502a29",
@@ -297,7 +297,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 23d ago"
+        "posted 24d ago"
       ],
       "score": 65,
       "is_senior": false,
@@ -349,7 +349,7 @@
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
         "direct from company board",
-        "posted 10d ago"
+        "posted 11d ago"
       ],
       "score": 60,
       "is_senior": false,
@@ -553,7 +553,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 3d ago"
+        "posted 4d ago"
       ],
       "score": 50,
       "is_senior": false,
@@ -575,7 +575,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 3d ago",
+        "posted 4d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -672,7 +672,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "direct from company board",
-        "posted 12d ago",
+        "posted 13d ago",
         "senior-leaning"
       ],
       "score": 50,
@@ -761,7 +761,7 @@
       "match_reasons": [
         "title matches \"LLM Engineer\"",
         "remote-friendly location",
-        "posted 9d ago"
+        "posted 10d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -805,7 +805,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 20d ago"
+        "posted 21d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -827,7 +827,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 20d ago",
+        "posted 21d ago",
         "senior-leaning"
       ],
       "score": 45,
