@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:44:36.707680+00:00",
+  "generated_at": "2026-12-30T23:30:20.422104+00:00",
   "count": 45,
   "jobs": [
     {
@@ -605,29 +605,6 @@
       "first_seen": "2026-12-24T20:29:30.834578+00:00"
     },
     {
-      "id": "19fa41a2ce4bbb7c",
-      "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
-      "company": "Unisys",
-      "url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-22T23:00:21+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"Platform Engineer\"",
-        "via alias \"Systems Engineer\"",
-        "remote-friendly location",
-        "posted 7d ago"
-      ],
-      "score": 50,
-      "is_senior": false,
-      "also_on": [],
-      "first_seen": "2026-12-23T00:34:14.439670+00:00"
-    },
-    {
       "id": "3d049023fdb682d1",
       "title": "Manager, Forward Deployed Engineering - UAE",
       "company": "OpenAI",
@@ -697,6 +674,29 @@
       "first_seen": "2026-12-28T00:01:41.325555+00:00"
     },
     {
+      "id": "19fa41a2ce4bbb7c",
+      "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
+      "company": "Unisys",
+      "url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-22T23:00:21+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "via alias \"Systems Engineer\"",
+        "remote-friendly location",
+        "posted 8d ago"
+      ],
+      "score": 45,
+      "is_senior": false,
+      "also_on": [],
+      "first_seen": "2026-12-23T00:34:14.439670+00:00"
+    },
+    {
       "id": "6e26a3dd93122024",
       "title": "LLM Engineer — Post-Training (Remote - Turkey)",
       "company": "EverAI",
@@ -733,7 +733,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 21d ago"
+        "posted 22d ago"
       ],
       "score": 45,
       "is_senior": false,
