@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:55:16.660645+00:00",
+  "generated_at": "2027-01-02T09:58:20.726108+00:00",
   "count": 49,
   "jobs": [
     {
@@ -99,7 +99,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 10d ago",
+        "posted 11d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -222,7 +222,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 25d ago",
+        "posted 26d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -247,7 +247,7 @@
         "title matches \"SRE\"",
         "via alias \"Site Reliability Engineer\"",
         "remote-friendly location",
-        "posted 25d ago",
+        "posted 26d ago",
         "senior-leaning"
       ],
       "score": 65,
@@ -603,6 +603,30 @@
       "first_seen": "2026-12-16T15:54:17.672288+00:00"
     },
     {
+      "id": "6670651d0a92b667",
+      "title": "Lead IT Systems Engineer - REMOTE",
+      "company": "Reflect Health",
+      "url": "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "tier": 2,
+      "location": "Remote",
+      "group": null,
+      "posted_at": "2026-12-04T09:00:08+00:00",
+      "salary": null,
+      "tags": [],
+      "match_reasons": [
+        "title matches \"Platform Engineer\"",
+        "via alias \"Systems Engineer\"",
+        "remote-friendly location",
+        "posted 29d ago",
+        "senior-leaning"
+      ],
+      "score": 45,
+      "is_senior": true,
+      "also_on": [],
+      "first_seen": "2027-01-02T09:58:20.726108+00:00"
+    },
+    {
       "id": "2f6618dfaba79135",
       "title": "Senior Infrastructure Engineer",
       "company": "Mercury",
@@ -663,30 +687,6 @@
       "tags": [],
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
-        "remote-friendly location",
-        "posted 29d ago",
-        "senior-leaning"
-      ],
-      "score": 45,
-      "is_senior": true,
-      "also_on": [],
-      "first_seen": "2027-01-01T08:32:36.089537+00:00"
-    },
-    {
-      "id": "69966dff3f416235",
-      "title": "Senior Database Reliability Engineer",
-      "company": "Sezzle",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "tier": 2,
-      "location": "Remote",
-      "group": null,
-      "posted_at": "2026-12-03T06:02:48+00:00",
-      "salary": null,
-      "tags": [],
-      "match_reasons": [
-        "title matches \"SRE\"",
-        "via alias \"Reliability Engineer\"",
         "remote-friendly location",
         "posted 29d ago",
         "senior-leaning"
@@ -869,7 +869,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 24d ago"
+        "posted 25d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -891,7 +891,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 24d ago",
+        "posted 25d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -937,7 +937,7 @@
       "match_reasons": [
         "title matches \"Platform Engineer\"",
         "remote-friendly location",
-        "posted 25d ago",
+        "posted 26d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -960,7 +960,7 @@
       "match_reasons": [
         "title matches \"DevOps Engineer\"",
         "remote-friendly location",
-        "posted 26d ago",
+        "posted 27d ago",
         "senior-leaning"
       ],
       "score": 45,
@@ -983,7 +983,7 @@
       "match_reasons": [
         "title matches \"Forward Deployed Engineer\"",
         "remote-friendly location",
-        "posted 28d ago"
+        "posted 29d ago"
       ],
       "score": 45,
       "is_senior": false,
@@ -1007,7 +1007,7 @@
       "match_reasons": [
         "title matches \"AI Engineer\"",
         "remote-friendly location",
-        "posted 29d ago"
+        "posted 30d ago"
       ],
       "score": 45,
       "is_senior": false,
